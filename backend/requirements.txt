@@ -13,6 +13,7 @@ PyJWT>=2.8.0
 python-magic>=0.4.27
 SQLAlchemy>=2.0.0
 psycopg2-binary>=2.9.9
+psycopg[binary]>=3.2,<4
 qdrant-client>=1.8.0
 redis>=5.0.0
 pytest>=8.0.0
